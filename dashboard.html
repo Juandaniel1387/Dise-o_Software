@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Panel Principal</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <h1>Panel Principal - Gestión de Bodega</h1>
+
+    <button onclick="logout()">Cerrar sesión</button>
+
+    <script>
+      function logout() {
+        localStorage.removeItem("usuarioActivo");
+        window.location.href = "index.html";
+      }
+    </script>
+  </body>
+</html>
